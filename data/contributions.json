@@ -1,9 +1,9 @@
 {
   "username": "divyanshu-tiwari001",
-  "fetched_at": "2026-12-19T12:12:52.530279+00:00",
-  "start_date": "2025-12-14",
-  "end_date": "2026-12-19",
-  "total_contributions": 903,
+  "fetched_at": "2026-12-20T12:21:27.432604+00:00",
+  "start_date": "2025-12-21",
+  "end_date": "2026-12-20",
+  "total_contributions": 904,
   "current_streak": 16,
   "longest_streak": 16,
   "best_day": {
@@ -23,44 +23,9 @@
     "2026-09": 158,
     "2026-10": 111,
     "2026-11": 29,
-    "2026-12": 74
+    "2026-12": 75
   },
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-21",
       "count": 0,
@@ -1878,8 +1843,13 @@
     },
     {
       "date": "2026-12-19",
-      "count": 7,
+      "count": 8,
       "level": 1
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0,
+      "level": 0
     }
   ]
 }
